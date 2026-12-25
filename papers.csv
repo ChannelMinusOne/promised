@@ -1,0 +1,912 @@
+month,wording,repo_link_in_abstract,published,published_second_check,code_files
+2025-01,plain,yes,yes,yes,3+
+2025-09,plain,yes,yes,yes,1-2
+2024-11,plain,no,yes,yes,3+
+2025-03,plain,no,yes,yes,3+
+2025-09,plain,no,no,no,3+
+2025-03,soon,no,yes,yes,3+
+2025-09,plain,yes,yes,yes,0
+2025-09,plain,no,yes,yes,3+
+2025-03,upon acceptance,no,no,no,0
+2025-09,plain,no,no,no,3+
+2025-01,plain,no,yes,yes,3+
+2025-09,upon acceptance,no,yes,yes,3+
+2025-03,plain,no,yes,yes,3+
+2025-01,upon acceptance,no,yes,yes,3+
+2025-09,plain,yes,no,no,3+
+2025-03,plain,yes,yes,yes,3+
+2025-03,plain,no,yes,yes,3+
+2025-01,plain,yes,yes,yes,3+
+2025-09,plain,yes,no,no,3+
+2025-01,plain,yes,yes,yes,3+
+2025-03,soon,yes,yes,yes,3+
+2025-03,plain,yes,yes,yes,1-2
+2025-09,plain,no,yes,yes,3+
+2025-01,plain,no,yes,yes,3+
+2024-11,plain,yes,yes,yes,3+
+2025-01,plain,no,yes,yes,3+
+2025-03,plain,no,yes,yes,3+
+2025-01,upon acceptance,no,yes,yes,3+
+2024-11,upon publication,no,no,no,0
+2024-11,plain,yes,yes,yes,3+
+2025-09,upon acceptance,no,yes,yes,3+
+2024-11,plain,yes,yes,yes,3+
+2025-01,plain,no,yes,yes,3+
+2025-03,upon publication,no,no,no,0
+2025-09,soon,no,no,no,3+
+2025-03,plain,yes,no,no,0
+2025-09,plain,yes,no,no,0
+2025-03,upon acceptance,no,yes,yes,0
+2024-11,plain,yes,yes,yes,3+
+2025-03,plain,no,yes,yes,3+
+2024-11,plain,no,yes,yes,0
+2025-01,plain,yes,yes,yes,3+
+2025-09,upon publication,no,yes,yes,0
+2025-03,plain,yes,yes,yes,0
+2025-03,plain,yes,yes,yes,0
+2024-11,soon,yes,yes,yes,3+
+2024-11,plain,yes,yes,yes,3+
+2025-03,plain,no,no,no,0
+2025-03,plain,yes,yes,yes,0
+2025-09,plain,no,no,no,3+
+2024-11,plain,no,yes,yes,3+
+2024-11,upon acceptance,no,no,no,0
+2025-03,plain,yes,yes,yes,3+
+2025-03,plain,yes,yes,yes,0
+2024-11,plain,yes,yes,yes,3+
+2025-09,plain,yes,yes,yes,3+
+2024-11,plain,no,yes,yes,3+
+2025-03,plain,no,yes,yes,3+
+2025-03,plain,yes,yes,yes,3+
+2025-01,plain,no,no,no,0
+2024-11,plain,yes,no,no,0
+2025-03,plain,no,yes,yes,0
+2025-01,plain,yes,yes,yes,3+
+2025-09,plain,yes,yes,yes,0
+2024-11,plain,no,yes,yes,3+
+2024-11,plain,no,yes,yes,0
+2025-03,plain,no,no,no,1-2
+2025-03,plain,yes,yes,yes,3+
+2024-11,plain,yes,yes,yes,3+
+2025-03,plain,no,yes,yes,3+
+2024-11,plain,no,yes,yes,3+
+2025-01,plain,no,yes,yes,0
+2024-11,upon publication,no,yes,yes,3+
+2025-03,soon,no,no,yes,3+
+2025-03,plain,no,yes,yes,3+
+2025-03,plain,no,no,no,0
+2025-09,upon acceptance,no,yes,yes,3+
+2025-01,plain,no,no,no,0
+2024-11,plain,no,yes,yes,0
+2025-03,plain,yes,no,no,3+
+2025-01,soon,no,yes,yes,0
+2025-01,plain,no,yes,yes,3+
+2025-09,plain,yes,yes,yes,3+
+2025-03,plain,yes,yes,yes,3+
+2024-11,plain,no,yes,yes,0
+2025-01,plain,yes,yes,yes,3+
+2025-03,upon publication,no,yes,yes,3+
+2025-03,plain,no,no,no,0
+2024-11,plain,no,yes,yes,3+
+2025-09,plain,no,no,no,0
+2025-09,plain,yes,yes,yes,3+
+2025-09,plain,no,no,no,3+
+2024-11,upon acceptance,no,no,no,0
+2024-11,plain,yes,yes,yes,3+
+2025-01,upon acceptance,no,no,no,0
+2025-09,plain,yes,yes,yes,3+
+2024-11,plain,no,yes,yes,3+
+2025-01,plain,no,no,no,0
+2025-09,plain,yes,yes,yes,3+
+2025-09,plain,no,no,no,0
+2025-09,plain,yes,yes,yes,3+
+2025-03,soon,no,yes,yes,3+
+2024-11,plain,no,yes,yes,3+
+2025-01,plain,no,yes,yes,3+
+2025-09,soon,no,yes,yes,3+
+2025-03,upon acceptance,no,yes,yes,3+
+2025-01,plain,yes,no,no,3+
+2024-11,plain,yes,yes,yes,3+
+2025-09,upon acceptance,no,no,no,0
+2025-03,upon acceptance,no,yes,yes,3+
+2025-03,plain,yes,yes,yes,1-2
+2025-03,plain,no,yes,yes,3+
+2025-03,plain,yes,no,no,3+
+2024-11,plain,yes,no,no,0
+2025-03,plain,no,yes,yes,3+
+2025-03,plain,no,yes,yes,3+
+2025-09,upon publication,no,yes,yes,3+
+2025-03,plain,yes,yes,yes,3+
+2025-03,plain,no,yes,yes,0
+2025-03,plain,yes,no,no,0
+2025-03,upon acceptance,no,yes,yes,3+
+2025-09,plain,no,yes,yes,0
+2025-03,plain,no,yes,yes,3+
+2025-03,plain,no,no,no,0
+2025-03,soon,no,yes,yes,0
+2025-09,plain,yes,yes,yes,3+
+2025-03,plain,yes,no,no,3+
+2025-03,plain,yes,yes,yes,3+
+2025-09,plain,no,yes,yes,3+
+2025-03,plain,no,yes,yes,0
+2025-01,plain,yes,yes,yes,3+
+2025-09,upon acceptance,no,no,no,0
+2025-03,plain,no,yes,yes,3+
+2025-01,plain,yes,yes,yes,3+
+2025-09,plain,no,no,no,3+
+2024-11,plain,no,yes,yes,3+
+2024-11,soon,no,yes,yes,3+
+2025-03,plain,yes,yes,yes,0
+2025-01,plain,yes,yes,yes,3+
+2025-09,upon acceptance,no,yes,yes,3+
+2025-03,plain,yes,yes,yes,3+
+2025-03,upon acceptance,yes,yes,yes,3+
+2025-09,soon,no,yes,yes,3+
+2025-03,plain,no,no,no,0
+2024-11,plain,yes,yes,yes,3+
+2024-11,plain,no,no,no,0
+2025-03,plain,yes,yes,yes,3+
+2025-03,plain,yes,yes,yes,0
+2025-01,soon,no,no,no,0
+2025-01,soon,yes,yes,yes,3+
+2025-09,plain,yes,yes,yes,3+
+2025-09,soon,no,yes,yes,3+
+2025-09,plain,yes,yes,yes,3+
+2024-11,plain,yes,no,no,0
+2025-09,soon,yes,no,no,3+
+2025-03,plain,no,yes,yes,3+
+2025-03,upon acceptance,no,yes,yes,3+
+2024-11,plain,yes,yes,yes,3+
+2025-09,plain,yes,yes,yes,0
+2024-11,plain,yes,yes,yes,3+
+2025-03,upon acceptance,no,yes,yes,0
+2024-11,upon acceptance,no,no,no,0
+2025-09,plain,no,yes,yes,3+
+2025-09,upon publication,no,yes,yes,3+
+2024-11,plain,no,yes,yes,3+
+2024-11,plain,no,yes,yes,3+
+2024-11,soon,no,no,no,0
+2025-09,plain,no,yes,yes,3+
+2025-03,soon,no,yes,yes,0
+2025-03,plain,no,yes,yes,3+
+2025-03,plain,no,yes,yes,0
+2025-03,plain,yes,yes,yes,3+
+2024-11,plain,yes,yes,yes,3+
+2025-03,plain,yes,yes,yes,3+
+2025-09,plain,yes,yes,yes,3+
+2024-11,upon acceptance,no,no,no,0
+2024-11,upon acceptance,yes,yes,yes,3+
+2025-09,upon acceptance,no,no,no,0
+2024-11,plain,yes,yes,yes,3+
+2025-09,plain,no,yes,yes,3+
+2024-11,upon acceptance,no,no,no,0
+2025-03,plain,yes,yes,yes,3+
+2025-03,upon acceptance,no,yes,yes,3+
+2025-03,plain,no,yes,yes,1-2
+2025-03,upon acceptance,no,no,no,0
+2024-11,upon publication,no,yes,yes,3+
+2025-01,upon acceptance,yes,yes,yes,3+
+2024-11,plain,yes,yes,yes,3+
+2025-03,plain,yes,yes,yes,3+
+2025-09,plain,yes,yes,yes,3+
+2024-11,plain,no,no,no,0
+2025-03,plain,no,yes,yes,3+
+2025-09,plain,yes,no,no,3+
+2024-11,plain,no,yes,yes,0
+2024-11,plain,no,no,no,3+
+2025-01,plain,no,yes,yes,3+
+2025-03,plain,yes,yes,yes,3+
+2025-03,plain,no,yes,yes,3+
+2025-09,plain,yes,yes,yes,3+
+2025-03,plain,no,yes,yes,3+
+2025-09,plain,no,no,no,0
+2024-11,plain,no,yes,yes,3+
+2024-11,plain,no,yes,yes,3+
+2025-09,upon acceptance,no,yes,yes,0
+2024-11,upon publication,no,yes,yes,0
+2025-01,plain,no,yes,yes,3+
+2024-11,plain,no,yes,yes,3+
+2025-03,plain,yes,yes,yes,3+
+2025-01,plain,no,yes,yes,0
+2025-03,plain,yes,no,no,3+
+2024-11,soon,no,yes,yes,0
+2025-03,plain,no,yes,yes,3+
+2024-11,plain,no,yes,yes,3+
+2024-11,plain,yes,yes,yes,3+
+2025-09,plain,yes,no,no,3+
+2024-11,plain,no,yes,yes,0
+2025-03,plain,yes,yes,yes,3+
+2025-03,plain,no,yes,yes,0
+2025-09,plain,no,yes,yes,0
+2025-09,plain,no,yes,yes,3+
+2025-03,upon acceptance,no,yes,yes,3+
+2024-11,plain,yes,yes,yes,3+
+2025-03,plain,yes,yes,yes,3+
+2025-03,plain,no,yes,yes,3+
+2025-09,plain,yes,yes,yes,3+
+2025-09,plain,yes,yes,yes,3+
+2025-09,plain,yes,no,no,0
+2025-01,soon,no,no,no,0
+2025-03,plain,no,yes,yes,0
+2025-03,upon acceptance,no,yes,yes,0
+2024-11,plain,no,yes,yes,3+
+2025-01,plain,yes,yes,yes,3+
+2025-09,plain,no,yes,yes,3+
+2025-01,plain,no,yes,yes,0
+2025-03,plain,no,no,no,0
+2025-01,plain,no,yes,yes,0
+2024-11,upon acceptance,no,yes,yes,0
+2025-03,plain,yes,no,no,0
+2025-09,plain,no,yes,yes,3+
+2025-09,soon,no,yes,yes,3+
+2025-09,upon publication,yes,yes,yes,3+
+2025-03,plain,no,no,no,0
+2024-11,plain,no,no,no,0
+2025-03,plain,yes,yes,yes,3+
+2025-03,plain,yes,yes,yes,3+
+2025-03,plain,yes,no,no,3+
+2025-09,upon acceptance,no,yes,yes,0
+2024-11,plain,no,no,no,0
+2025-09,plain,yes,no,no,0
+2025-03,plain,no,yes,yes,3+
+2024-11,plain,no,no,no,0
+2025-03,upon publication,no,yes,yes,3+
+2024-11,plain,no,yes,yes,3+
+2025-09,plain,yes,yes,yes,0
+2025-01,plain,yes,yes,yes,3+
+2025-09,upon publication,no,no,yes,3+
+2024-11,plain,no,yes,yes,3+
+2025-09,plain,yes,yes,yes,3+
+2025-09,plain,no,no,no,0
+2024-11,plain,no,no,no,0
+2024-11,plain,yes,yes,yes,3+
+2025-03,plain,yes,no,no,3+
+2025-03,plain,yes,yes,yes,3+
+2025-03,plain,yes,yes,yes,0
+2025-09,soon,no,yes,yes,0
+2024-11,upon publication,no,yes,yes,3+
+2025-03,plain,no,yes,yes,3+
+2025-03,upon publication,no,yes,yes,3+
+2025-09,plain,no,yes,yes,3+
+2025-03,soon,no,yes,yes,3+
+2025-03,plain,no,yes,yes,3+
+2025-03,plain,yes,yes,yes,3+
+2025-01,plain,no,yes,yes,3+
+2025-01,plain,no,yes,yes,3+
+2025-03,plain,yes,yes,yes,0
+2025-03,plain,yes,yes,yes,3+
+2024-11,plain,yes,yes,yes,3+
+2025-09,plain,yes,no,no,3+
+2025-03,plain,yes,yes,yes,3+
+2025-09,upon acceptance,no,no,no,0
+2025-01,plain,yes,yes,yes,0
+2025-01,upon acceptance,no,yes,yes,3+
+2025-09,plain,no,no,no,3+
+2025-03,plain,no,yes,yes,3+
+2025-01,plain,no,no,no,0
+2024-11,plain,yes,yes,yes,3+
+2024-11,plain,no,yes,yes,3+
+2024-11,plain,no,no,no,0
+2025-03,plain,no,yes,yes,3+
+2025-09,plain,no,yes,yes,3+
+2025-09,plain,yes,yes,yes,3+
+2025-03,plain,no,yes,yes,3+
+2025-03,plain,yes,yes,yes,3+
+2025-03,upon publication,no,yes,yes,3+
+2024-11,plain,no,yes,yes,3+
+2024-11,plain,yes,yes,yes,3+
+2024-11,upon publication,no,yes,yes,3+
+2024-11,plain,no,no,no,3+
+2025-03,soon,no,no,no,0
+2025-09,soon,no,yes,yes,3+
+2024-11,upon acceptance,no,yes,yes,3+
+2025-01,plain,yes,yes,yes,0
+2025-03,plain,no,yes,yes,3+
+2025-03,plain,no,yes,yes,3+
+2025-03,plain,no,yes,yes,3+
+2025-09,plain,yes,yes,yes,3+
+2025-09,plain,yes,yes,yes,3+
+2024-11,upon acceptance,no,yes,yes,0
+2025-03,upon publication,no,no,no,0
+2025-01,upon acceptance,no,yes,yes,3+
+2025-03,plain,no,no,no,0
+2024-11,plain,yes,yes,yes,3+
+2025-09,plain,yes,yes,yes,3+
+2025-09,plain,yes,yes,yes,3+
+2024-11,plain,yes,yes,yes,3+
+2025-03,plain,yes,yes,yes,3+
+2025-03,upon acceptance,no,yes,yes,3+
+2024-11,plain,yes,no,no,3+
+2025-03,plain,yes,yes,yes,3+
+2025-01,plain,yes,yes,yes,3+
+2025-09,plain,no,no,no,3+
+2024-11,soon,no,no,no,0
+2025-03,plain,yes,yes,yes,3+
+2024-11,plain,no,yes,yes,0
+2025-09,upon acceptance,no,no,no,0
+2025-09,plain,no,no,no,0
+2024-11,upon publication,no,yes,yes,3+
+2025-03,plain,yes,yes,yes,3+
+2025-03,plain,no,yes,yes,3+
+2025-09,plain,yes,yes,yes,3+
+2025-03,plain,yes,yes,yes,3+
+2025-03,plain,no,yes,yes,3+
+2025-01,plain,no,yes,yes,3+
+2025-03,soon,no,yes,yes,3+
+2025-03,plain,yes,yes,yes,3+
+2025-01,plain,no,yes,yes,0
+2024-11,plain,yes,yes,yes,3+
+2025-03,plain,yes,yes,yes,0
+2025-03,plain,no,yes,yes,3+
+2025-09,plain,no,yes,yes,3+
+2025-03,plain,no,yes,yes,3+
+2025-01,plain,yes,yes,yes,3+
+2025-03,upon acceptance,no,yes,yes,0
+2025-03,plain,no,yes,yes,3+
+2025-03,plain,no,yes,yes,0
+2025-09,plain,yes,yes,yes,3+
+2025-01,upon acceptance,no,yes,yes,0
+2025-03,plain,no,no,no,3+
+2024-11,upon publication,no,no,no,0
+2025-03,plain,no,yes,yes,3+
+2025-09,plain,no,yes,yes,3+
+2025-03,plain,yes,yes,yes,3+
+2024-11,plain,yes,yes,yes,1-2
+2025-01,upon acceptance,no,no,no,0
+2025-09,plain,yes,no,no,3+
+2025-03,soon,no,yes,yes,3+
+2025-03,plain,no,no,no,0
+2025-01,plain,yes,yes,yes,3+
+2024-11,plain,no,yes,yes,3+
+2025-01,plain,yes,yes,yes,3+
+2025-03,plain,no,yes,yes,0
+2025-09,upon acceptance,no,no,no,0
+2024-11,plain,no,yes,yes,0
+2024-11,plain,no,yes,yes,3+
+2025-03,plain,yes,yes,yes,3+
+2025-09,plain,yes,yes,yes,3+
+2025-03,plain,yes,yes,yes,3+
+2025-03,upon acceptance,no,yes,yes,3+
+2025-01,upon acceptance,no,yes,yes,3+
+2025-09,plain,no,no,no,0
+2025-09,upon acceptance,no,no,no,0
+2025-03,upon acceptance,no,no,no,0
+2024-11,plain,no,yes,yes,3+
+2025-03,upon acceptance,no,yes,yes,3+
+2025-03,plain,no,yes,yes,3+
+2025-09,plain,yes,no,no,0
+2025-09,upon publication,no,yes,yes,3+
+2024-11,plain,yes,yes,yes,0
+2025-03,plain,no,no,no,3+
+2025-09,plain,yes,yes,yes,3+
+2025-01,plain,no,yes,yes,3+
+2024-11,plain,no,yes,yes,0
+2025-03,plain,no,yes,yes,0
+2025-03,plain,yes,yes,yes,0
+2025-03,plain,no,yes,yes,0
+2024-11,plain,no,yes,yes,3+
+2025-09,plain,yes,no,no,0
+2025-03,plain,yes,no,no,3+
+2024-11,plain,no,yes,yes,3+
+2024-11,upon acceptance,no,yes,yes,0
+2024-11,upon acceptance,no,no,no,0
+2025-09,upon acceptance,no,yes,yes,3+
+2024-11,upon acceptance,no,no,no,3+
+2025-03,plain,no,yes,yes,3+
+2025-01,upon publication,no,no,no,0
+2025-03,plain,yes,no,no,0
+2025-03,plain,no,yes,yes,3+
+2024-11,plain,yes,yes,yes,3+
+2024-11,plain,no,yes,yes,0
+2025-09,plain,yes,yes,yes,3+
+2025-03,plain,no,no,no,0
+2024-11,plain,yes,no,no,3+
+2025-03,plain,yes,yes,yes,3+
+2025-03,plain,yes,no,no,3+
+2025-03,plain,no,no,no,3+
+2025-03,plain,yes,yes,yes,3+
+2025-01,plain,yes,yes,yes,3+
+2025-09,plain,no,yes,yes,0
+2025-03,plain,no,yes,yes,3+
+2025-09,upon acceptance,no,yes,yes,3+
+2025-09,soon,no,no,yes,3+
+2024-11,upon acceptance,no,no,no,0
+2025-03,plain,yes,yes,yes,0
+2025-01,plain,yes,yes,yes,3+
+2024-11,plain,no,no,no,3+
+2025-01,plain,yes,yes,yes,3+
+2025-03,plain,yes,no,no,0
+2024-11,plain,no,no,no,0
+2025-09,plain,no,yes,yes,3+
+2025-03,plain,no,yes,yes,3+
+2025-03,plain,yes,yes,yes,0
+2025-09,plain,yes,yes,yes,3+
+2024-11,upon publication,no,no,no,0
+2025-03,plain,no,yes,yes,3+
+2024-11,plain,no,yes,yes,3+
+2025-03,plain,no,yes,yes,3+
+2025-01,upon acceptance,no,no,yes,3+
+2024-11,plain,no,yes,yes,3+
+2025-09,plain,no,no,no,0
+2025-01,plain,yes,yes,yes,3+
+2025-03,upon acceptance,no,yes,yes,0
+2025-09,soon,no,yes,yes,3+
+2024-11,plain,no,no,no,3+
+2025-09,plain,yes,yes,yes,3+
+2024-11,upon publication,no,yes,yes,0
+2025-03,plain,no,yes,yes,3+
+2025-03,upon publication,no,no,no,0
+2024-11,plain,no,yes,yes,3+
+2025-03,soon,no,no,no,0
+2025-01,plain,yes,yes,yes,3+
+2025-09,plain,no,no,no,3+
+2025-03,plain,no,yes,yes,0
+2025-03,plain,yes,yes,yes,3+
+2025-03,plain,no,yes,yes,3+
+2025-03,plain,no,yes,yes,0
+2025-09,plain,no,no,no,0
+2025-03,plain,no,yes,yes,3+
+2025-03,plain,no,yes,yes,3+
+2025-03,plain,no,no,no,0
+2024-11,plain,no,yes,yes,3+
+2025-03,plain,no,yes,yes,3+
+2024-11,plain,yes,yes,yes,0
+2025-03,plain,yes,yes,yes,3+
+2025-03,plain,no,no,no,0
+2025-09,plain,no,yes,yes,3+
+2025-09,upon acceptance,no,yes,yes,3+
+2024-11,plain,yes,yes,yes,3+
+2025-03,plain,no,yes,yes,0
+2025-03,soon,no,yes,yes,3+
+2025-09,plain,yes,yes,yes,3+
+2025-03,upon acceptance,no,yes,yes,0
+2025-03,plain,no,no,no,0
+2024-11,plain,no,yes,yes,3+
+2025-09,upon publication,no,yes,yes,3+
+2024-11,plain,no,yes,yes,0
+2025-01,plain,yes,yes,yes,3+
+2025-03,soon,yes,no,no,0
+2025-09,plain,yes,yes,yes,3+
+2024-11,plain,no,yes,yes,0
+2025-01,plain,yes,yes,yes,0
+2024-11,plain,yes,yes,yes,3+
+2025-03,soon,no,no,no,0
+2025-01,plain,no,yes,yes,3+
+2025-09,plain,yes,yes,yes,3+
+2025-03,upon acceptance,no,yes,yes,0
+2025-03,upon acceptance,no,yes,yes,0
+2025-03,upon acceptance,no,yes,yes,0
+2025-09,plain,no,no,yes,3+
+2025-03,plain,no,yes,yes,3+
+2025-09,soon,no,yes,yes,3+
+2024-11,plain,yes,no,no,3+
+2025-03,plain,no,yes,yes,3+
+2025-03,plain,no,yes,yes,3+
+2025-03,plain,yes,yes,yes,3+
+2025-03,soon,no,yes,yes,0
+2025-03,plain,yes,yes,yes,3+
+2025-03,plain,yes,yes,yes,3+
+2025-03,plain,no,yes,yes,3+
+2025-03,upon acceptance,no,yes,yes,3+
+2025-01,plain,yes,yes,yes,3+
+2025-03,plain,yes,yes,yes,3+
+2024-11,upon acceptance,no,no,no,3+
+2025-01,plain,no,yes,yes,3+
+2025-03,plain,no,yes,yes,3+
+2024-11,upon acceptance,no,yes,yes,3+
+2025-09,plain,no,yes,yes,3+
+2025-09,upon acceptance,no,no,no,0
+2024-11,plain,no,yes,yes,3+
+2025-09,upon acceptance,yes,no,no,0
+2025-09,plain,no,no,no,0
+2025-09,upon publication,no,no,no,0
+2024-11,plain,no,no,no,3+
+2025-03,upon acceptance,no,yes,yes,0
+2025-09,soon,no,yes,yes,0
+2025-03,upon acceptance,no,no,no,0
+2024-11,plain,yes,yes,yes,3+
+2025-09,soon,no,no,no,0
+2025-03,upon acceptance,no,yes,yes,3+
+2025-03,soon,no,yes,yes,3+
+2025-03,plain,no,yes,yes,3+
+2025-03,plain,no,yes,yes,0
+2024-11,plain,no,yes,yes,3+
+2024-11,plain,yes,yes,yes,3+
+2025-03,plain,no,no,no,3+
+2025-01,plain,no,no,no,3+
+2025-09,plain,yes,yes,yes,3+
+2025-03,plain,no,yes,yes,3+
+2024-11,plain,no,no,no,3+
+2025-03,plain,no,yes,yes,3+
+2025-03,upon acceptance,no,no,no,0
+2025-03,plain,no,yes,yes,3+
+2025-03,plain,no,no,no,0
+2025-03,plain,yes,yes,yes,3+
+2025-03,plain,yes,yes,yes,3+
+2025-01,plain,yes,yes,yes,0
+2025-03,plain,no,no,no,3+
+2025-09,plain,yes,yes,yes,3+
+2024-11,plain,yes,yes,yes,3+
+2025-03,plain,no,no,no,0
+2024-11,plain,no,yes,yes,3+
+2025-03,plain,yes,no,no,3+
+2025-03,plain,no,yes,yes,3+
+2025-03,upon acceptance,no,yes,yes,3+
+2025-03,plain,no,yes,yes,3+
+2025-09,plain,yes,yes,yes,3+
+2025-03,plain,yes,no,no,3+
+2025-09,plain,yes,yes,yes,1-2
+2025-01,plain,yes,yes,yes,3+
+2025-09,plain,yes,no,no,0
+2024-11,plain,no,no,no,0
+2024-11,plain,no,yes,yes,3+
+2025-03,plain,yes,no,no,3+
+2025-01,plain,no,yes,yes,0
+2025-09,plain,no,yes,yes,3+
+2025-03,upon acceptance,yes,yes,yes,3+
+2025-09,plain,no,no,no,0
+2025-01,plain,no,yes,yes,0
+2025-09,upon acceptance,no,yes,yes,0
+2025-03,plain,no,yes,yes,3+
+2025-03,plain,no,yes,yes,3+
+2025-03,plain,yes,yes,yes,3+
+2025-03,plain,no,yes,yes,3+
+2025-09,plain,yes,no,no,3+
+2025-03,plain,no,yes,yes,3+
+2025-03,upon acceptance,no,yes,yes,3+
+2025-03,plain,no,yes,yes,3+
+2025-01,plain,no,no,no,0
+2025-01,plain,no,yes,yes,0
+2024-11,soon,no,no,no,0
+2025-09,plain,yes,yes,yes,3+
+2024-11,soon,no,no,no,0
+2025-03,plain,yes,no,no,3+
+2025-01,plain,no,yes,yes,3+
+2024-11,plain,yes,yes,yes,3+
+2025-01,plain,yes,yes,yes,3+
+2024-11,plain,yes,yes,yes,3+
+2025-03,upon acceptance,no,yes,yes,3+
+2025-03,plain,no,yes,yes,3+
+2025-03,soon,no,yes,yes,0
+2024-11,plain,yes,yes,yes,3+
+2024-11,plain,no,no,no,0
+2025-03,upon publication,no,yes,yes,3+
+2025-01,upon publication,no,yes,yes,0
+2025-03,plain,no,yes,yes,0
+2025-01,upon acceptance,no,yes,yes,0
+2025-03,plain,yes,yes,yes,3+
+2024-11,plain,no,no,no,0
+2025-01,plain,yes,yes,yes,3+
+2025-09,plain,no,yes,yes,3+
+2025-03,plain,yes,yes,yes,3+
+2025-09,plain,no,yes,yes,3+
+2025-03,plain,no,yes,yes,3+
+2025-01,plain,yes,yes,yes,0
+2025-01,plain,no,yes,yes,3+
+2025-03,soon,yes,yes,yes,3+
+2025-09,plain,no,yes,yes,3+
+2025-03,plain,yes,yes,yes,3+
+2025-03,upon acceptance,no,yes,yes,3+
+2025-03,plain,yes,no,no,3+
+2025-01,plain,yes,yes,yes,0
+2025-03,plain,yes,yes,yes,3+
+2025-09,plain,no,yes,yes,3+
+2024-11,plain,yes,no,no,3+
+2025-03,upon acceptance,no,yes,yes,3+
+2025-03,plain,no,yes,yes,3+
+2025-03,plain,no,no,no,3+
+2025-01,plain,yes,no,no,0
+2025-03,plain,no,no,no,1-2
+2024-11,plain,no,yes,yes,0
+2025-09,plain,no,no,yes,3+
+2025-03,upon acceptance,no,yes,yes,0
+2024-11,plain,no,yes,yes,3+
+2024-11,upon acceptance,no,yes,yes,3+
+2025-03,plain,no,yes,yes,3+
+2025-03,plain,no,yes,yes,3+
+2025-03,plain,yes,yes,yes,3+
+2025-09,upon acceptance,yes,yes,yes,3+
+2025-01,plain,yes,no,no,0
+2024-11,plain,no,yes,yes,3+
+2024-11,plain,no,no,no,3+
+2025-09,plain,yes,yes,yes,3+
+2025-09,upon acceptance,no,no,no,1-2
+2025-01,upon acceptance,no,yes,yes,0
+2024-11,soon,no,no,no,0
+2025-01,plain,no,yes,yes,0
+2024-11,upon acceptance,no,yes,yes,0
+2025-09,upon publication,no,yes,yes,3+
+2025-03,plain,yes,yes,yes,0
+2025-03,soon,no,no,no,0
+2024-11,plain,no,yes,yes,3+
+2024-11,upon acceptance,no,yes,yes,3+
+2024-11,plain,no,no,no,0
+2024-11,plain,no,yes,yes,3+
+2025-03,plain,no,no,no,0
+2025-01,plain,yes,yes,yes,0
+2025-03,plain,no,no,no,0
+2025-03,soon,no,yes,yes,3+
+2025-09,plain,no,yes,yes,0
+2024-11,plain,no,no,no,0
+2024-11,plain,yes,no,no,0
+2024-11,plain,no,yes,yes,0
+2025-01,plain,yes,yes,yes,3+
+2025-09,upon publication,no,yes,yes,3+
+2025-09,plain,no,no,no,0
+2024-11,plain,yes,yes,yes,3+
+2025-09,plain,no,yes,yes,3+
+2025-09,upon acceptance,no,no,no,0
+2024-11,plain,no,yes,yes,3+
+2025-09,plain,no,no,yes,3+
+2025-03,plain,no,yes,yes,3+
+2024-11,plain,yes,yes,yes,3+
+2025-09,plain,yes,yes,yes,3+
+2024-11,plain,no,yes,yes,3+
+2025-03,plain,yes,yes,yes,3+
+2025-09,plain,no,yes,yes,0
+2024-11,upon acceptance,no,yes,yes,3+
+2024-11,plain,no,yes,yes,3+
+2025-09,plain,yes,yes,yes,3+
+2025-03,plain,yes,yes,yes,3+
+2024-11,upon acceptance,no,no,no,0
+2025-01,plain,no,yes,yes,0
+2024-11,plain,no,yes,yes,3+
+2025-03,plain,yes,yes,yes,3+
+2025-01,plain,yes,yes,yes,3+
+2025-03,plain,yes,yes,yes,0
+2025-01,plain,no,yes,yes,3+
+2025-09,plain,yes,no,no,3+
+2025-01,plain,no,yes,yes,3+
+2025-09,upon acceptance,no,yes,yes,3+
+2025-09,plain,yes,yes,yes,3+
+2024-11,plain,yes,yes,yes,3+
+2025-01,plain,yes,yes,yes,3+
+2024-11,plain,yes,yes,yes,3+
+2025-01,plain,no,no,no,0
+2025-03,plain,no,yes,yes,0
+2025-09,plain,yes,yes,yes,3+
+2025-03,plain,yes,yes,yes,0
+2025-03,plain,yes,yes,yes,3+
+2025-09,plain,yes,yes,yes,3+
+2025-03,plain,yes,yes,yes,3+
+2025-09,plain,no,no,no,0
+2025-03,plain,no,yes,yes,3+
+2025-09,plain,no,yes,yes,3+
+2024-11,plain,no,no,yes,0
+2025-09,plain,no,no,no,0
+2025-03,plain,yes,no,no,0
+2025-03,plain,no,yes,yes,3+
+2024-11,plain,no,yes,yes,0
+2025-09,plain,yes,yes,yes,3+
+2025-03,plain,yes,yes,yes,3+
+2025-09,plain,no,no,no,0
+2024-11,plain,yes,yes,yes,3+
+2025-09,soon,no,yes,yes,3+
+2025-03,upon acceptance,no,no,no,0
+2024-11,plain,no,yes,yes,0
+2025-03,upon acceptance,no,no,no,3+
+2025-09,plain,yes,yes,yes,3+
+2025-09,plain,yes,yes,yes,3+
+2025-09,soon,no,yes,yes,0
+2025-09,plain,yes,no,no,0
+2025-01,plain,no,yes,yes,3+
+2024-11,upon publication,no,yes,yes,3+
+2025-03,plain,yes,no,no,0
+2025-03,upon publication,no,yes,yes,3+
+2025-09,plain,yes,yes,yes,3+
+2024-11,plain,yes,no,no,3+
+2025-03,plain,no,yes,yes,0
+2025-03,upon acceptance,no,yes,yes,3+
+2025-09,plain,yes,yes,yes,0
+2025-01,plain,no,yes,yes,3+
+2025-03,upon publication,no,yes,yes,3+
+2025-09,upon acceptance,no,no,no,0
+2025-09,plain,no,yes,yes,0
+2024-11,plain,no,yes,yes,3+
+2025-09,plain,yes,yes,yes,0
+2024-11,upon acceptance,no,no,no,0
+2025-03,plain,no,yes,yes,3+
+2024-11,upon publication,no,yes,yes,0
+2025-03,plain,no,yes,yes,3+
+2025-03,upon acceptance,no,yes,yes,0
+2025-03,upon acceptance,no,yes,yes,3+
+2025-03,soon,no,yes,yes,3+
+2024-11,plain,no,yes,yes,3+
+2025-03,plain,yes,no,no,0
+2024-11,plain,no,yes,yes,3+
+2025-09,upon acceptance,no,no,no,0
+2025-03,plain,yes,no,no,3+
+2025-09,upon acceptance,no,yes,yes,3+
+2025-01,upon acceptance,yes,yes,yes,3+
+2024-11,plain,no,no,no,0
+2025-09,plain,yes,yes,yes,3+
+2025-01,plain,no,yes,yes,1-2
+2025-09,plain,no,yes,yes,3+
+2025-03,plain,no,no,no,0
+2025-01,plain,no,no,no,3+
+2025-03,plain,yes,no,no,3+
+2025-03,plain,no,yes,yes,0
+2025-03,upon acceptance,no,yes,yes,3+
+2025-03,plain,no,yes,yes,0
+2025-01,plain,no,yes,yes,3+
+2025-03,plain,yes,yes,yes,0
+2025-09,plain,yes,no,no,3+
+2025-09,plain,no,no,no,3+
+2025-03,plain,no,yes,yes,3+
+2025-03,plain,no,yes,yes,3+
+2025-01,plain,yes,yes,yes,3+
+2025-09,plain,yes,yes,yes,3+
+2025-03,plain,yes,yes,yes,3+
+2025-09,plain,no,yes,yes,3+
+2024-11,soon,no,yes,yes,0
+2025-09,plain,yes,yes,yes,3+
+2025-01,plain,no,no,no,0
+2025-01,plain,no,yes,yes,3+
+2025-09,upon acceptance,no,no,no,0
+2024-11,plain,no,yes,yes,3+
+2024-11,soon,no,yes,yes,3+
+2025-09,plain,no,yes,yes,3+
+2025-03,plain,no,yes,yes,0
+2025-09,plain,yes,no,no,3+
+2025-09,upon publication,no,no,no,0
+2025-01,plain,no,no,no,3+
+2025-01,plain,yes,yes,yes,3+
+2025-01,plain,no,yes,yes,3+
+2025-09,plain,yes,yes,yes,0
+2025-03,upon publication,no,yes,yes,3+
+2025-01,plain,no,no,no,3+
+2025-01,plain,no,yes,yes,3+
+2025-03,plain,no,yes,yes,0
+2024-11,soon,no,no,no,0
+2024-11,plain,no,no,no,0
+2025-09,plain,yes,yes,yes,3+
+2025-03,plain,no,yes,yes,0
+2025-09,plain,no,no,no,0
+2024-11,plain,no,yes,yes,0
+2024-11,upon acceptance,no,no,no,0
+2025-03,plain,no,yes,yes,3+
+2025-03,plain,no,yes,yes,3+
+2024-11,soon,no,yes,yes,3+
+2025-09,plain,yes,yes,yes,0
+2025-01,plain,no,yes,yes,0
+2025-09,plain,no,yes,yes,3+
+2025-01,plain,no,yes,yes,3+
+2025-03,upon publication,no,yes,yes,0
+2025-03,plain,yes,yes,yes,3+
+2025-01,upon publication,no,no,no,3+
+2025-09,plain,no,yes,yes,0
+2025-01,upon acceptance,no,yes,yes,3+
+2025-09,plain,no,no,no,3+
+2025-03,plain,no,yes,yes,3+
+2025-03,plain,yes,yes,yes,3+
+2024-11,plain,no,yes,yes,0
+2025-03,plain,yes,yes,yes,3+
+2025-03,plain,no,yes,yes,3+
+2025-03,plain,no,yes,yes,3+
+2025-03,plain,yes,no,no,0
+2024-11,plain,yes,yes,yes,3+
+2025-09,plain,yes,no,no,3+
+2025-01,plain,yes,yes,yes,3+
+2025-01,upon publication,yes,yes,yes,3+
+2025-03,plain,yes,yes,yes,0
+2025-09,plain,no,no,no,0
+2025-03,soon,no,yes,yes,3+
+2025-09,plain,no,yes,yes,3+
+2025-03,plain,no,yes,yes,3+
+2024-11,soon,no,yes,yes,3+
+2025-09,plain,yes,yes,yes,3+
+2025-03,plain,yes,no,no,0
+2025-03,upon acceptance,no,yes,yes,0
+2025-03,plain,yes,yes,yes,3+
+2024-11,plain,no,yes,yes,0
+2025-09,plain,no,yes,yes,0
+2025-03,plain,no,no,no,0
+2025-03,plain,yes,yes,yes,3+
+2025-03,plain,no,yes,yes,3+
+2025-03,plain,no,yes,yes,3+
+2024-11,plain,no,yes,yes,3+
+2025-09,upon acceptance,no,yes,yes,0
+2025-03,plain,yes,yes,yes,3+
+2025-03,plain,no,no,no,0
+2025-03,plain,no,no,no,3+
+2024-11,upon acceptance,no,yes,yes,3+
+2024-11,plain,yes,yes,yes,0
+2025-03,plain,no,yes,yes,0
+2024-11,upon acceptance,no,no,no,0
+2025-09,plain,yes,yes,yes,0
+2024-11,upon acceptance,no,yes,yes,0
+2025-01,upon publication,no,yes,yes,3+
+2025-09,plain,yes,yes,yes,3+
+2024-11,plain,yes,yes,yes,3+
+2024-11,upon acceptance,no,yes,yes,3+
+2025-03,plain,yes,yes,yes,3+
+2024-11,plain,yes,yes,yes,0
+2025-09,upon acceptance,no,yes,yes,0
+2024-11,plain,yes,yes,yes,3+
+2025-09,soon,no,no,no,0
+2025-01,plain,yes,yes,yes,3+
+2024-11,plain,no,yes,yes,3+
+2025-03,upon acceptance,no,no,no,0
+2024-11,plain,no,no,no,3+
+2025-03,plain,no,yes,yes,0
+2025-09,plain,no,yes,yes,3+
+2024-11,plain,no,yes,yes,0
+2024-11,plain,yes,yes,yes,3+
+2025-09,plain,yes,yes,yes,3+
+2024-11,plain,no,no,no,3+
+2025-01,plain,no,yes,yes,3+
+2025-01,soon,no,yes,yes,3+
+2025-03,plain,no,no,no,0
+2025-09,plain,no,yes,yes,3+
+2025-09,plain,no,yes,yes,3+
+2024-11,upon acceptance,no,yes,yes,0
+2025-09,plain,yes,no,no,0
+2024-11,plain,yes,yes,yes,3+
+2024-11,plain,no,yes,yes,3+
+2025-01,plain,yes,yes,yes,3+
+2025-01,plain,yes,no,no,0
+2025-03,plain,no,no,no,0
+2025-03,plain,no,yes,yes,0
+2025-01,plain,yes,yes,yes,3+
+2025-03,plain,no,no,no,3+
+2025-03,upon acceptance,no,yes,yes,3+
+2024-11,upon acceptance,no,yes,yes,0
+2025-01,soon,no,no,no,0
+2025-01,plain,yes,yes,yes,3+
+2025-03,plain,yes,yes,yes,0
+2025-03,plain,yes,yes,yes,3+
+2025-03,plain,yes,yes,yes,3+
+2024-11,plain,no,no,no,0
+2024-11,plain,yes,yes,yes,0
+2025-03,plain,yes,yes,yes,3+
+2025-03,plain,no,yes,yes,0
+2025-03,plain,no,yes,yes,3+
+2025-01,plain,yes,yes,yes,0
+2024-11,plain,yes,no,no,3+
+2024-11,plain,no,no,no,3+
+2024-11,plain,no,yes,yes,3+
+2025-03,plain,yes,yes,yes,3+
+2025-03,plain,yes,yes,yes,1-2
+2025-01,plain,no,no,no,0
+2025-01,plain,no,yes,yes,3+
+2024-11,upon acceptance,no,no,no,0
+2025-09,plain,yes,yes,yes,3+
+2025-01,plain,no,yes,yes,3+
+2024-11,plain,yes,no,no,3+
+2024-11,plain,no,yes,yes,3+
+2025-03,plain,no,yes,yes,3+
+2025-03,plain,yes,yes,yes,3+
+2025-01,plain,no,no,no,0
+2025-03,plain,no,yes,yes,3+
+2024-11,plain,yes,yes,yes,3+
+2025-09,plain,no,no,yes,0
+2024-11,plain,no,yes,yes,0
+2025-03,plain,no,yes,yes,3+
+2025-03,plain,yes,yes,yes,3+
+2025-09,plain,yes,yes,yes,0
+2025-03,plain,no,no,no,3+
+2025-01,plain,no,yes,yes,3+
+2025-09,plain,no,no,no,0
+2024-11,plain,no,no,no,0
+2025-03,upon acceptance,no,yes,yes,3+
+2025-03,plain,no,no,no,0
+2025-09,plain,no,yes,yes,3+
+2024-11,plain,yes,yes,yes,3+
+2025-09,plain,yes,yes,yes,3+
+2025-03,plain,yes,yes,yes,0
+2025-09,plain,yes,yes,yes,3+
+2025-09,plain,no,yes,yes,3+
+2025-03,plain,yes,yes,yes,3+
+2025-03,plain,no,yes,yes,3+
+2024-11,plain,no,yes,yes,3+
+2025-09,plain,no,no,no,3+
+2024-11,plain,yes,no,no,3+
+2025-03,plain,yes,yes,yes,3+
+2025-03,plain,no,yes,yes,0
+2025-01,upon acceptance,no,yes,yes,0
+2025-03,plain,no,yes,yes,0
+2025-03,plain,yes,yes,yes,3+
+2024-11,plain,yes,no,no,3+
+2024-11,plain,no,yes,yes,1-2
+2025-09,plain,yes,no,no,3+
+2025-09,soon,no,yes,yes,3+

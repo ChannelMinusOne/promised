@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Code will be released</title>
+<meta name="description" content="AI papers that promised code without linking a repository, one to two years later.">
+<style>
+:root { --bg:#14171b; --wall:#21262d; --text:#eceff1; --soft:#a3abb4; --on:#f5c542; --off:#3a414a }
+* { box-sizing:border-box }
+body { margin:0; background:var(--bg); color:var(--text); font:17px/1.55 system-ui,"Segoe UI",sans-serif }
+main { max-width:720px; margin:0 auto; padding:28px 20px 60px }
+.card { display:flex; align-items:center; gap:10px; color:var(--soft); font:15px ui-monospace,Consolas,monospace }
+.card i { display:block; width:112px; height:8px; background:linear-gradient(90deg,#c8c8c8 0 14.3%,#c8c83c 0 28.6%,#3cc8c8 0 42.9%,#3cc83c 0 57.2%,#c83cc8 0 71.5%,#c83c3c 0 85.8%,#3c3cc8 0) }
+h1 { font-size:clamp(30px,7vw,46px); line-height:1.1; margin:18px 0 10px }
+h2 { font-size:21px; margin:40px 0 8px }
+p { margin:10px 0 }
+a { color:var(--on) }
+.soft { color:var(--soft) }
+.menus { display:grid; grid-template-columns:repeat(auto-fit,minmax(190px,1fr)); gap:12px; margin:22px 0 8px }
+label { font-size:14px; color:var(--soft); display:block }
+select { width:100%; margin-top:4px; padding:10px; font:inherit; color:var(--text); background:var(--wall); border:1px solid var(--off); border-radius:6px }
+.group { margin:22px 0 }
+.group b { font-size:40px; color:var(--on); margin-right:10px }
+.squares { display:grid; grid-template-columns:repeat(auto-fill,minmax(9px,1fr)); gap:3px; margin-top:8px }
+.squares i { aspect-ratio:1; background:var(--off) } .squares i.on { background:var(--on) }
+ul { padding-left:20px } li { margin:6px 0 }
+</style>
+</head>
+<body>
+<main>
+<div class="card"><i></i>CH −1</div>
+<h1>“Code will be released.”</h1>
+<p>AI papers that promised code in the abstract, and whether we could find any in December 2026. One square is one paper. Yellow means there is code.</p>
+
+<div class="menus">
+  <label>Repository link in the abstract
+    <select id="link"><option value="no">no</option><option value="yes">yes</option><option value="">either</option></select></label>
+  <label>What the promise said
+    <select id="wording"><option value="">anything</option><option value="plain">“will be released”</option><option value="soon">“soon”</option><option value="upon acceptance">“upon acceptance”</option><option value="upon publication">“upon publication”</option></select></label>
+  <label>Posted to arXiv
+    <select id="month"><option value="">all four months</option><option>2024-11</option><option>2025-01</option><option>2025-03</option><option>2025-09</option></select></label>
+</div>
+<div id="out" aria-live="polite"><p class="soft">Loading the data…</p></div>
+
+<h2>What counts</h2>
+<ul>
+  <li><b>Code:</b> a repository that is the paper's own, with at least one code file. A README or a project page alone doesn't count.</li>
+  <li><b>Published:</b> Semantic Scholar or Crossref lists a journal or conference version, or the authors say so on arXiv.</li>
+  <li>“No publication found” is not “rejected”, and “no code found” is not “broke the promise”. That is why no paper is named here.</li>
+</ul>
+
+<h2>Is it real?</h2>
+<p>We saw the gap in three months, fixed the method, and tested it on a fourth month we hadn't looked at. It held, a bit smaller. Then our own checks found two mistakes in the search, which we fixed for every paper. The gap shrank by five points. Both versions, and every rule, are in the <a href="PROTOCOL.md">protocol</a>.</p>
+<p>It doesn't show why. Teams that get published may simply be the ones that also finish their code.</p>
+
+<h2>Check it</h2>
+<p><a href="papers.csv">papers.csv</a> has one line per paper, without names. <a href="recompute.py">recompute.py</a> turns it into every number above. If your paper is one of them and you want to know what we found, ask us and we'll look again.</p>
+<p class="soft"><a href="https://x.com/ChannelMinusOne">Channel −1</a>, December 2026. Related: E. Cervera counted the same promise in published robotics papers, <a href="https://arxiv.org/abs/2612.13548">arXiv 2612.13548</a>.</p>
+</main>
+<script>
+const $ = id => document.getElementById(id), out = $("out");
+let rows = [];
+function draw() {
+  const f = { repo_link_in_abstract: $("link").value, wording: $("wording").value, month: $("month").value };
+  const pick = rows.filter(r => Object.entries(f).every(([k, v]) => !v || r[k] === v));
+  out.replaceChildren(...[["yes", "of the published papers have code"], ["no", "of the papers we couldn't find published have code"]].map(([p, text]) => {
+    const g = pick.filter(r => r.published === p), k = g.filter(r => r.code_files !== "0").length;
+    const div = document.createElement("div"); div.className = "group";
+    if (!g.length) { div.textContent = "No papers in this group."; return div; }
+    const b = document.createElement("b"); b.textContent = Math.round(100 * k / g.length) + "%";
+    const s = document.createElement("span"); s.textContent = text;
+    const n = document.createElement("div"); n.className = "soft"; n.textContent = k + " of " + g.length;
+    const q = document.createElement("div"); q.className = "squares"; q.setAttribute("aria-hidden", "true");
+    for (let i = 0; i < g.length; i++) { const e = document.createElement("i"); if (i < k) e.className = "on"; q.append(e); }
+    div.append(b, s, n, q); return div;
+  }));
+}
+fetch("papers.csv").then(r => { if (!r.ok) throw r.status; return r.text(); }).then(t => {
+  const [head, ...lines] = t.trim().split(/\r?\n/).map(l => l.split(","));
+  rows = lines.map(l => Object.fromEntries(head.map((h, i) => [h, l[i]]))); draw();
+}).catch(() => { out.textContent = "The data file could not be loaded. It is papers.csv in the repository."; });
+for (const id of ["link", "wording", "month"]) $(id).addEventListener("change", draw);
+</script>
+</body>
+</html>
